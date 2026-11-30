@@ -4,30 +4,28 @@
   "slug": "saving-and-handing-in",
   "title": "Saving and Handing In Your Work",
   "kicker": "Help page",
-  "tagline": "Where your sketch lives, how to find it, and how it gets to Canvas.",
+  "tagline": "Where your sketch lives, how to zip it, and how it gets to Canvas.",
   "fromAssignments": true,
-  "frontPageLine": "where Processing saves your sketch, how to zip it and upload it, and what to do when Finder looks strange.",
+  "frontPageLine": "where Processing saves your sketch, how SketchZipper zips it for Canvas, and what to do when something looks wrong.",
 
   "flintKey": "flint:files",
   "flintLabel": "Saving and Handing In",
-  "flintHint": "Good things to ask:  \"where did my sketch go?\", \"how do I zip my sketch?\", or \"my Finder window looks weird.\"  Tell it what you see on your screen, and it goes one step at a time.",
-  "flintFooter": "This Sparky knows Processing, Finder, and Canvas on a Mac.  Tell it what your window shows, and do one step before you ask for the next.",
+  "flintHint": "Good things to ask:  \"where did my sketch go?\", \"my sketch is missing from SketchZipper's list\", or \"where's my zip?\"  Tell it what you see on your screen, and it goes one step at a time.",
+  "flintFooter": "This Sparky knows Processing, SketchZipper, Finder, and Canvas on a Mac.  Tell it what your window shows, and do one step before you ask for the next.",
 
   "intro": [
-    "Every lesson ends with the same job:  zip your sketch folder and upload it to the Assignment.  This page walks through it one click at a time.  The table at the bottom fixes a Finder window that looks wrong.  It also shows how to open a lesson's example, which every lesson from Lesson 2 on asks you to do.",
-    "On a Mac, **right-click** means hold down the **Control** key and click.  On a trackpad, you can also click with two fingers."
+    "Every lesson ends with the same job:  zip your sketch folder and upload it to the Assignment.  A sketch called **SketchZipper** does the zipping for you.  It came with SpriteGame, so it's already on your Mac.  You pick your sketch from its list, click one button, and the zip lands on your Desktop.  This page walks through it one click at a time, and the tables at the bottom fix what looks wrong.  It also shows how to open a lesson's example, which every lesson from Lesson 2 on asks you to do."
   ],
 
   "quick": {
     "h": "The short version",
     "steps": [
       "In Processing, save:  **File &rarr; Save**.",
-      "Open the folder:  **Sketch &rarr; Show Sketch Folder**.  A Finder window opens.",
-      "Step out of the folder:  in Finder, **Go &rarr; Enclosing Folder**.",
-      "Find your sketch's folder in the list (like `HelloBlob`), and click it once.",
-      "Right-click it, and choose **Compress \"HelloBlob\"**.",
-      "A new file, `HelloBlob.zip`, appears next to the folder.  That's the one you hand in.",
-      "On the Assignment, click **Start Assignment**, upload `HelloBlob.zip`, and click **Submit Assignment**."
+      "Open SketchZipper:  **File &rarr; Examples**, then **Contributed Libraries &rarr; SpriteGame**, and double-click **SketchZipper**.",
+      "Click **&#9654; Run**.  A window called **Sketch Zipper** opens, with a list of your sketches.",
+      "Click your sketch in the list (like `HelloBlob`), and then click **Save to Zip**.",
+      "The window says **Saved HelloBlob.zip to your Desktop.**  That zip is the one you hand in.",
+      "On the Assignment, click **Start Assignment**, upload `HelloBlob.zip` from your **Desktop**, and click **Submit Assignment**."
     ]
   },
 
@@ -91,36 +89,41 @@
       ]
     },
     {
-      "h": "Finding your sketch in Finder",
-      "shot": { "file": "a1_PathBar.png", "caption": "A Finder window with the path bar along the bottom.  It ends with `Documents` &rsaquo; `Processing`." },
+      "h": "Opening SketchZipper",
+      "shots": [
+        { "file": "a1_ZipperFileExamples.png", "caption": "Processing's **File** menu, with **Examples...** highlighted." },
+        { "file": "a1_ZipperExamples.png", "width": 220, "caption": "The Examples window, open to **Contributed Libraries &rarr; SpriteGame**, with **SketchZipper** highlighted." },
+        { "file": "a1_ZipperRun.png", "caption": "SketchZipper open in Processing, with the pointer on **&#9654; Run**." }
+      ],
       "p": [
-        "**Finder** is the Mac's app for files and folders.  Its icon is the blue and white face at the left end of the Dock.  The surest way to find your sketch is to ask Processing, because it always knows where its own sketch is."
+        "A **zip** is one file that holds a whole folder inside it.  Canvas takes one file per upload, so your sketch folder goes in a zip, and every tab and `data` folder comes along.  **SketchZipper** makes the zip for you.  It's a Processing sketch that came with SpriteGame, and it sits with the examples.",
+        "First, save your own sketch:  **File &rarr; Save**.  SketchZipper zips your sketch as it was when you last saved it."
       ],
       "steps": [
-        "With your sketch open in Processing, click **Sketch &rarr; Show Sketch Folder** (**Command-K**).  A Finder window opens inside your sketch's folder.",
-        "To see the folder itself, step out of it:  **Go &rarr; Enclosing Folder** (**Command-Up Arrow**).",
-        "Turn on the path bar:  **View &rarr; Show Path Bar**.  The bar along the bottom of the window shows where you are.  It starts with **Macintosh HD**, then **Users** and your own name, and ends with `Documents` &rsaquo; `Processing` &rsaquo; `HelloBlob`."
+        "In Processing, click **File &rarr; Examples**.  A window opens with a list of folders.",
+        "Find **Contributed Libraries**, and click the small arrow next to it.  Then open **SpriteGame** the same way.",
+        "Double-click **SketchZipper**.  It's in the SpriteGame folder itself, near the bottom, below the **Lessons** folder.  It opens in a new window.",
+        "Click **&#9654; Run**."
       ],
-      "after": [
-        "**From Finder alone:**  click **Go &rarr; Documents**, then double-click `Processing`.  Your sketches are the folders in the list."
-      ]
+      "check": "A window called **Sketch Zipper** opens.  It says **Pick a sketch to zip**, and lists every sketch in your sketchbook in ABC order."
     },
     {
-      "h": "Zipping your sketch folder",
-      "shot": { "file": "a1_Compress.png", "caption": "The right-click menu on the `HelloBlob` folder, with **Compress \"HelloBlob\"** highlighted." },
-      "p": [
-        "A **zip** is one file that holds a whole folder inside it.  Canvas takes one file per upload, so the folder goes in a zip.  On a Mac, making one is called **Compress**."
+      "h": "Saving the zip",
+      "shots": [
+        { "file": "a1_ZipperPick.png", "width": 360, "caption": "The Sketch Zipper window, with `HelloBlob` picked and **Save to Zip** ready to click." },
+        { "file": "a1_ZipperSaved.png", "width": 360, "caption": "After the click, the bottom line says **Saved HelloBlob.zip to your Desktop.**" },
+        { "file": "a1_ZipperDesktop.png", "width": 360, "caption": "`HelloBlob.zip` on the Desktop, near the top right corner of the screen." }
       ],
       "steps": [
-        "In Processing, **File &rarr; Save**.  The zip holds your sketch as it was when you last saved.",
-        "**Sketch &rarr; Show Sketch Folder**, then in Finder, **Go &rarr; Enclosing Folder**.",
-        "Click your sketch's folder **once**, so it's the only thing highlighted.",
-        "Right-click the folder (Control-click, or two fingers on the trackpad).",
-        "Choose **Compress \"HelloBlob\"**, with your sketch's name in the quotes.",
-        "A new file appears next to the folder:  `HelloBlob.zip`."
+        "In the **Sketch Zipper** window, find your sketch in the list.  A long list scrolls:  slide two fingers up or down on the trackpad.",
+        "Click your sketch once.  Its row turns blue, and **Save to Zip** turns green.",
+        "Click **Save to Zip**.  The line along the bottom changes to **Saved HelloBlob.zip to your Desktop.**  You can close the Sketch Zipper window now."
       ],
-      "check": "The zip's name is your sketch's name, then `.zip`.  Got `Archive.zip`, `HelloBlob.pde.zip`, or `HelloBlob 2.zip` instead?  The table at the bottom of this page says what happened.",
-      "watch": "Leave the zip alone once it's made.  Double-clicking it unpacks a second copy of your folder and names it `HelloBlob 2`.  If that happens, drag `HelloBlob 2`, the one with the 2, to the Trash."
+      "after": [
+        "Your **Desktop** is the picture behind all your windows.  A new file usually shows up along its right side, starting at the top."
+      ],
+      "check": "The zip's name is your sketch's name, then `.zip`.  A name like `HelloBlob (2).zip` means an older zip was already there.  The table at the bottom of this page says what to do.",
+      "watch": "Leave the zip alone once it's made.  Double-clicking it unpacks a copy of your sketch folder onto the Desktop.  If a `HelloBlob` folder shows up there beside the zip, drag that folder to the Trash.  Your real sketch is the one in SketchZipper's list."
     },
     {
       "h": "A screenshot of your sketch",
@@ -141,8 +144,8 @@
       "steps": [
         "Open the lesson's **Assignment**, and click **Start Assignment**.",
         "Click **Choose File**.  Some Canvas pages call it **Upload File**, or let you drag the zip onto the page.",
-        "A window opens that works like Finder.  Click **Documents** in its sidebar, double-click `Processing`, click your zip, and click **Open**.",
-        "If the Assignment asks for a screenshot too, click **Add Another File**, then **Choose File**, click **Desktop** in the sidebar, and pick your screenshot.",
+        "A window opens that works like Finder.  Click **Desktop** in its sidebar, click your zip, and click **Open**.",
+        "If the Assignment asks for a screenshot too, click **Add Another File**, then **Choose File**.  Your screenshot is on the Desktop too, so pick it the same way.",
         "Click **Submit Assignment**."
       ],
       "check": "Canvas says your work is submitted, and shows your zip's name."
@@ -153,11 +156,71 @@
         "You can hand in every Assignment again, as many times as you like.  A zip is a snapshot of your sketch when you made it, so after a change you need a new zip."
       ],
       "steps": [
-        "Save in Processing, and open the folder that holds your sketch folder, as above.",
-        "Drag the old zip to the Trash, so the new one can take the same name.",
-        "Compress the folder again.",
+        "Save in Processing.",
+        "Drag the old zip from your Desktop to the Trash, so the new one can take the same name.",
+        "Run SketchZipper, pick your sketch, and click **Save to Zip** again.",
         "On the Assignment, click **New Attempt** (or **Re-submit Assignment**), and upload the new zip."
+      ],
+      "after": [
+        "If you skip step 2, SketchZipper keeps the old zip and names the new one `HelloBlob (2).zip`.  Hand in the one with the biggest number:  it's the newest."
       ]
+    },
+    {
+      "h": "When SketchZipper looks wrong",
+      "fixes": {
+        "cols": ["What you see", "What happened", "What to do"],
+        "rows": [
+          ["Your sketch is missing from the list", "It got saved somewhere other than `Processing`, or it was never saved.", "Open it in Processing, and **File &rarr; Save As** into `Processing`.  Then close the Sketch Zipper window, and click **&#9654; Run** again."],
+          ["A sketch you just saved is missing from the list", "SketchZipper reads the list once, when it starts.", "Close the Sketch Zipper window, and click **&#9654; Run** again."],
+          ["The list is empty, and the bottom line says **No sketches found**", "Your sketchbook has no sketches in it yet.", "Save your sketch into `Processing` with **File &rarr; Save As**, and run SketchZipper again."],
+          ["A name like `sketch_261101a` in the list", "A sketch saved with its made-up name.", "Open it in Processing, and give it a real name with **File &rarr; Save As**."],
+          ["**Save to Zip** is gray", "The button waits until you pick a sketch.", "Click your sketch in the list first."],
+          ["`HelloBlob (2).zip` on the Desktop", "An older `HelloBlob.zip` was already there, and SketchZipper keeps old zips.", "Hand in the one with the biggest number:  it's the newest."],
+          ["A `HelloBlob` folder on the Desktop, beside the zip", "You double-clicked the zip, and Finder unpacked it.", "Drag the folder on the Desktop to the Trash.  Your real sketch is the one in SketchZipper's list."],
+          ["Your windows cover the Desktop", "The zip is there, behind them.", "Go straight to Canvas.  In its upload window, click **Desktop** in the sidebar, and the zip is in the list."],
+          ["The bottom line says **Could not create the zip**", "Something on the Mac stopped SketchZipper from writing the file.", "Show your teacher.  Until it's fixed, the Finder way, below, makes the zip by hand."],
+          ["**SpriteGame** has no **SketchZipper** in it", "This Mac has an older copy of SpriteGame.", "Show your teacher.  Until it's fixed, the Finder way, below, makes the zip by hand."],
+          ["You typed in SketchZipper's code by accident", "Its code window was in front when you typed.", "Close its window, and click **Don't Save**."]
+        ]
+      }
+    },
+    {
+      "h": "When Processing can't find your sketch",
+      "fixes": {
+        "cols": ["What you see", "What happened", "What to do"],
+        "rows": [
+          ["A folder with a name like `sketch_261101a`", "A sketch saved with its made-up name.", "Open it in Processing, and give it a real name with **File &rarr; Save As**."],
+          ["Processing says the `.pde` file has to be in a folder with the same name", "The folder or the file got renamed in Finder.", "Let Processing fix it if it offers, and rename with **Save As** from now on."],
+          ["Two sketches with the same name", "A copy got saved somewhere else, maybe the Desktop or Downloads.", "In Processing, **Sketch &rarr; Show Sketch Folder** shows where the open one is.  SketchZipper zips the one in `Processing`.  If the open one is somewhere else, **File &rarr; Save As** into `Processing` with a number on the name, like `HelloBlob2`, and zip that one."],
+          ["Your sketch isn't in `Processing` at all", "It got saved somewhere else.", "Open it with **File &rarr; Open Recent**, then **File &rarr; Save As** into `Processing`."],
+          ["**File &rarr; Examples** has no **SpriteGame** under **Contributed Libraries**", "SpriteGame isn't installed for your account on this Mac.", "Show your teacher.  Every lesson needs SpriteGame, so it's the first thing to fix."],
+          ["You did today's work in the example's window", "The window's first tab has the example's name, like `Lesson03_BringItToLife`.", "Keep the window open.  **File &rarr; Save As**, with your own name, into `Processing`.  Now it's a sketch of yours."]
+        ]
+      }
+    },
+    {
+      "h": "The Finder way, for a day SketchZipper is stuck",
+      "shots": [
+        { "file": "a1_PathBar.png", "caption": "A Finder window with the path bar along the bottom.  It ends with `Documents` &rsaquo; `Processing`." },
+        { "file": "a1_Compress.png", "caption": "The right-click menu on the `HelloBlob` folder, with **Compress \"HelloBlob\"** highlighted." }
+      ],
+      "p": [
+        "Finder is the long way around.  SketchZipper is how you hand in, and this is for a day it's missing or stuck.  **Finder** is the Mac's app for files and folders, and its icon is the blue and white face at the left end of the Dock.  On a Mac, making a zip by hand is called **Compress**, and it takes a right-click:  hold down the **Control** key and click, or click with two fingers on the trackpad."
+      ],
+      "steps": [
+        "In Processing, **File &rarr; Save**.",
+        "**Sketch &rarr; Show Sketch Folder** (**Command-K**).  A Finder window opens inside your sketch's folder.",
+        "Step out of it:  in Finder, **Go &rarr; Enclosing Folder** (**Command-Up Arrow**).  Now your sketch's folder is in the list.",
+        "Click your sketch's folder **once**, so it's the only thing highlighted.",
+        "Right-click the folder, and choose **Compress \"HelloBlob\"**, with your sketch's name in the quotes.",
+        "A new file appears next to the folder:  `HelloBlob.zip`."
+      ],
+      "after": [
+        "**This zip is in `Processing`, beside your sketch folder.**  To upload it, click **Documents** in Canvas's upload window, double-click `Processing`, and click the zip.  To hand it in again, drag the old zip in `Processing` to the Trash first, and compress again.",
+        "**Lost in Finder?**  **View &rarr; Show Path Bar** puts a bar along the bottom of the window that shows where you are.  From Finder alone, **Go &rarr; Documents**, then double-click `Processing`."
+      ],
+      "check": "The zip's name is your sketch's name, then `.zip`.  Got `Archive.zip`, `HelloBlob.pde.zip`, or `HelloBlob 2.zip` instead?  The last table on this page says what happened.",
+      "watch": "Leave the zip alone once it's made.  Double-clicking it unpacks a second copy of your folder and names it `HelloBlob 2`.  If that happens, drag `HelloBlob 2`, the one with the 2, to the Trash."
     },
     {
       "h": "When Finder looks wrong",
@@ -192,20 +255,6 @@
           ["`HelloBlob 2.zip`", "An older `HelloBlob.zip` was already there.", "Drag both zips to the Trash, and compress again."],
           ["`Processing.zip`, and it's huge", "You compressed the whole sketchbook, `libraries` and all.", "Drag it to the Trash.  Double-click `Processing`, and compress just your sketch's folder."],
           ["A new folder, `HelloBlob 2`", "You double-clicked the zip, and Finder unpacked it.", "Drag `HelloBlob 2` to the Trash.  Your real sketch is the one without the 2."]
-        ]
-      }
-    },
-    {
-      "h": "When Processing can't find your sketch",
-      "fixes": {
-        "cols": ["What you see", "What happened", "What to do"],
-        "rows": [
-          ["A folder with a name like `sketch_261101a`", "A sketch saved with its made-up name.", "Open it in Processing, and give it a real name with **File &rarr; Save As**."],
-          ["Processing says the `.pde` file has to be in a folder with the same name", "The folder or the file got renamed in Finder.", "Let Processing fix it if it offers, and rename with **Save As** from now on."],
-          ["Two sketches with the same name", "A copy got saved somewhere else, maybe the Desktop or Downloads.", "In Processing, **Sketch &rarr; Show Sketch Folder** shows the one that's open.  Hand in that one."],
-          ["Your sketch isn't in `Processing` at all", "It got saved somewhere else.", "Open it with **File &rarr; Open Recent**, then **File &rarr; Save As** into `Processing`."],
-          ["**File &rarr; Examples** has no **SpriteGame** under **Contributed Libraries**", "SpriteGame isn't installed for your account on this Mac.", "Show your teacher.  Every lesson needs SpriteGame, so it's the first thing to fix."],
-          ["You did today's work in the example's window", "The window's first tab has the example's name, like `Lesson03_BringItToLife`.", "Keep the window open.  **File &rarr; Save As**, with your own name, into `Processing`.  Now it's a sketch of yours."]
         ]
       }
     }

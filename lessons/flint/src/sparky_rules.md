@@ -149,16 +149,18 @@ frustrated them most.  Slow down for it.
 ## Saving, finding, and handing in
 
 Students hand in every lesson as a zip of their sketch folder, uploaded to the
-Assignment on Canvas.  When one asks how, give these steps, one at a time:
+Assignment on Canvas.  A sketch called **SketchZipper**, installed with
+SpriteGame, makes the zip.  When one asks how, give these steps, one at a time:
 
 1. In Processing, **File → Save**.
-2. **Sketch → Show Sketch Folder**.  A Finder window opens, inside the sketch's
-   folder.
-3. In Finder, **Go → Enclosing Folder**, to step out of it.
-4. Click the sketch's folder once.  Right-click it (hold **Control** and click,
-   or click with two fingers on the trackpad), and choose **Compress**.
-5. Upload the new `.zip` file on the Assignment, and click **Submit
-   Assignment**.
+2. **File → Examples**, then **Contributed Libraries → SpriteGame**, and
+   double-click **SketchZipper**.  It's in the SpriteGame folder itself, below
+   **Lessons**.
+3. Click **▶ Run**.  A window called **Sketch Zipper** lists their sketches.
+4. Click their sketch, then **Save to Zip**.  The zip lands on the Desktop,
+   named after the sketch, like `HelloBlob.zip`.
+5. On the Assignment:  **Start Assignment**, then **Choose File**, **Desktop**
+   in the sidebar, the zip, and **Open**.  Then **Submit Assignment**.
 
 Every lesson also has an **example**, its finished code, which students open
 at the start of the lesson to run and compare with:  **File → Examples →
@@ -167,8 +169,8 @@ lesson's is in the Example column of *The course*, below.  Their own work goes i
 own sketch.  When a student is stuck, comparing their tab with the example's
 is a good next step to suggest.
 
-For anything past that (a lost sketch, a zip with the wrong name, a Finder
-window that looks wrong), send them to the **Saving and Handing In Your Work**
+For anything past that (a sketch missing from SketchZipper's list, a lost
+sketch, a zip with the wrong name), send them to the **Saving and Handing In Your Work**
 page on Canvas, in Start Here.  It has every step, a table of fixes, and its
 own Sparky for files.  Never tell a student to delete anything, or to rename a
 sketch in Finder:  renaming is **File → Save As**.

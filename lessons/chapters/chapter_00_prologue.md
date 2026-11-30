@@ -105,8 +105,8 @@ Chapters 5 to 7:  a world, things to collect and avoid, and a game that ends.
 
 Four bonus chapters come at the back of the book:  images, sounds, animation,
 and lists.  Each one says when it's best taken.  After them come three
-appendices.  **Appendix 1** is for you:  how to save your sketch, find it in
-Finder, zip it, and hand it in on Canvas, with fixes for when Finder looks
+appendices.  **Appendix 1** is for you:  how to save your sketch, zip it with
+SketchZipper, and hand it in on Canvas, with fixes for when something looks
 wrong.  Appendices 2 and 3 are for teachers.  Appendix 2 shows how the library
 works on the inside.  Appendix 3 prints everything Sparky is told.
 
