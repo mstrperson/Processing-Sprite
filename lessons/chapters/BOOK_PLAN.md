@@ -26,7 +26,7 @@ is that run's log.
 | Prologue | [`chapter_00_prologue.md`](chapter_00_prologue.md) | drafted, with Jason's answers in it |
 | Chapters 1 to 7 | `chapter_01_hello_blob.md` to `chapter_07_build_your_game.md` | drafted, every Check verified |
 | Bonus A to D | `bonus_a_images.md` to `bonus_d_lists.md` | drafted, every Check verified, as far as a machine can check sound |
-| Appendix 1, saving and handing in | [`student_reference_files.md`](student_reference_files.md) | drafted 2026-11-01:  saving, Finder, zipping, and handing in on a Mac.  Its five screenshots taken on a Mac 2026-11-02 (below).  S.6, opening a lesson's example, added the same day |
+| Appendix 1, saving and handing in | [`student_reference_files.md`](student_reference_files.md) | drafted 2026-11-01:  saving, Finder, zipping, and handing in on a Mac.  Its five screenshots taken on a Mac 2026-11-02 (below).  S.6, opening a lesson's example, added the same day.  Rewritten 2026-11-30 around SketchZipper, with six more screenshots;  Finder moved to Part Four, as a last resort |
 | Appendix 2, the library | [`reference_api.md`](reference_api.md) | drafted, every claim about the library verified |
 | Their plans | [`planning/`](planning/) | one per piece, and one verification script per piece |
 | Their openings | [`book/`](book/) | one per chapter and bonus chapter |
@@ -60,7 +60,15 @@ sections are numbered A1.1, A2.1, A3.1, so they never clash with Chapter 1's
 
 **Appendix 1, saving and handing in, added 2026-11-01.**  Saving, finding a
 sketch in Finder, zipping it, and uploading it to Canvas, for students to come
-back to, with tables of fixes for a Finder window left in an odd state.  The
+back to, with tables of fixes for a Finder window left in an odd state.
+
+**Rewritten around SketchZipper, 2026-11-30.**  Jason:  Finder is too
+cumbersome for sixth graders, and every student's Mac has SketchZipper pushed
+to it (the example added in library 1.0.3).  Part Two now zips with
+SketchZipper, which puts the zip on the Desktop, and Part Three fixes what
+SketchZipper and Processing do wrong.  The Finder steps and their two fix
+tables moved, unchanged, to Part Four, *The Finder way*, as a last resort.
+A1.1 to A1.6 kept their numbers;  everything after A1.6 was renumbered.  The
 prologue and Chapter 1's first save point to it.  Its twin is
 the Canvas help page *Saving and Handing In Your Work*
 (`../canvas_import/guides/saving-and-handing-in.json`), and its Sparky is
@@ -100,11 +108,28 @@ Lessons**.  The same five are on the Canvas help page, through each section's
 | A1.1 | a sketch folder open in Finder, list view:  `HelloBlob` with `HelloBlob.pde` and `MyCharacter.pde` | `a1_SketchFolder.png` |
 | A1.3 | Processing's Save box, name `HelloBlob`, **Where** set to `Processing` | `a1_SaveBox.png` |
 | A1.6 | the Examples window, open to **Contributed Libraries → SpriteGame → Lessons**, `Lesson03_BringItToLife` highlighted | `a1_Examples.png` |
-| A1.9 | a Finder window with the path bar showing `Documents › Processing` | `a1_PathBar.png` |
-| A1.11 | the right-click menu on the `HelloBlob` folder, **Compress "HelloBlob"** highlighted | `a1_Compress.png` |
+| A1.17 | a Finder window with the path bar showing `Documents › Processing` | `a1_PathBar.png` |
+| A1.19 | the right-click menu on the `HelloBlob` folder, **Compress "HelloBlob"** highlighted | `a1_Compress.png` |
+
+**Six more, taken 2026-11-30** on the same Mac (Processing 4.4.4), by scripting
+Processing from the shell:  `screencapture` for the frames, AppleScript and a
+CoreGraphics mouse event for the clicks.  SketchZipper ran for real against a
+sketchbook of five stand-in sketches named after the lessons, each a single
+`.pde`, and made a real `HelloBlob.zip` on the Desktop.  The stand-ins and the
+zip were deleted afterward.  The Desktop shot is cropped to its top right
+corner.
+
+| Section | The picture | File |
+|---|---|---|
+| A1.8 | Processing's **File** menu, **Examples...** highlighted | `a1_ZipperFileExamples.png` |
+| A1.8 | the Examples window, open to **Contributed Libraries → SpriteGame**, **SketchZipper** highlighted | `a1_ZipperExamples.png` |
+| A1.8 | SketchZipper's code in Processing, the pointer on **▶ Run** | `a1_ZipperRun.png` |
+| A1.9 | the Sketch Zipper window, `HelloBlob` picked, **Save to Zip** green | `a1_ZipperPick.png` |
+| A1.9 | the same window after the click:  **Saved HelloBlob.zip to your Desktop.** | `a1_ZipperSaved.png` |
+| A1.9 | `HelloBlob.zip` at the Desktop's top right | `a1_ZipperDesktop.png` |
 
 The path bar shows the whole path, from **Macintosh HD** through **Users** and
-the account's name.  A1.9 and the help page say so, from 2026-11-02.
+the account's name.  A1.17 and the help page say so, from 2026-11-02.
 
 A postscript, the C# book's record of how its book got made, was left for Jason:
 it's meta-analysis in his voice, and PROGRESS.md has the raw material.

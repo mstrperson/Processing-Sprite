@@ -433,8 +433,8 @@ function GuideLink($guide) {
 # The line under every Assignment's list of things to turn in.
 $HANDIN = $null
 function HandInHowTo() {
-  $t = 'To zip your sketch:&nbsp; <strong>Sketch &rarr; Show Sketch Folder</strong>, then <strong>Go &rarr; Enclosing Folder</strong> in Finder.&nbsp; Right-click your sketch folder, and choose <strong>Compress</strong>.'
-  if ($HANDIN) { $t += '&nbsp; Every click, and help when Finder looks strange:&nbsp; ' + (GuideLink $HANDIN) + '.' }
+  $t = 'To zip your sketch:&nbsp; save it, then open <strong>File &rarr; Examples &rarr; Contributed Libraries &rarr; SpriteGame &rarr; SketchZipper</strong>.&nbsp; Run it, click your sketch, and click <strong>Save to Zip</strong>.&nbsp; The zip lands on your Desktop.'
+  if ($HANDIN) { $t += '&nbsp; Every click, and help when something looks wrong:&nbsp; ' + (GuideLink $HANDIN) + '.' }
   return $t
 }
 
@@ -479,6 +479,7 @@ function Build-Guide($guide) {
     foreach ($p in $sec.p) { [void]$sb.Append((P $p)) }
     if ($sec.steps) { [void]$sb.Append((Numbered $sec.steps)) }
     [void]$sb.Append((Shot $sec.shot))
+    foreach ($s in $sec.shots) { [void]$sb.Append((Shot $s)) }
     if ($sec.bullets) { [void]$sb.Append((Bullets $sec.bullets)) }
     foreach ($p in $sec.after) { [void]$sb.Append((P $p)) }
     if ($sec.check) { [void]$sb.Append((Callout '&#9989;' 'Check' $sec.check '#1d7a44' '#f1fbf5' '#c2e6d1')) }

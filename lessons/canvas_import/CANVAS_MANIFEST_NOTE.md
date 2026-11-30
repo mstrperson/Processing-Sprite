@@ -109,8 +109,9 @@ What `html/pages/saving-and-handing-in.html` now contains, five times:
 
 - **The `src` is a bare file name, and the file isn't in `html/`.** The PNGs live in
   `lessons/chapters/screenshots/` (`../../chapters/screenshots/` from `html/`), with the book's
-  other screenshots. Today the five are `a1_SketchFolder.png`, `a1_SaveBox.png`, `a1_Examples.png`,
-  `a1_PathBar.png`, and `a1_Compress.png`.
+  other screenshots. Today the eleven are `a1_SketchFolder.png`, `a1_SaveBox.png`, `a1_Examples.png`,
+  the six SketchZipper shots `a1_Zipper*.png` (added 2026-11-30), `a1_PathBar.png`, and
+  `a1_Compress.png`. A section can carry several, through `shots`, a list of `shot`s.
 - **Done (2026-11-02, WinsorForms.Core branch `feature/canvas-import-images`):** the manifest now
   has a top-level **`imageFolder: "../../chapters/screenshots"`**, written by `Write-Manifest`'s
   caller. For every `<img>` whose `src` is a bare name, the importer reads the file from there,

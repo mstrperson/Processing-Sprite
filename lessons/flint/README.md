@@ -48,8 +48,8 @@ buttons at it.
 | Any lesson | `code_helper.md` | the course front page, or wherever you want a general helper | none |
 
 **The Saving and Handing In Sparky does no code.**  It walks students through
-saving in Processing, finding a sketch in Finder, zipping it, and uploading it
-to Canvas, and it fixes a Finder window that looks wrong.  The shared rules are
+saving in Processing, zipping a sketch with SketchZipper, and uploading it to
+Canvas, and it fixes what looks wrong, with Finder as the backup.  The shared rules are
 about code, so its source has a `<!-- NO SPARKY RULES ... -->` comment where the
 others have `<!-- SPARKY RULES -->`, and its own rules instead, including a list
 of things it must never tell a student to delete.  Attach

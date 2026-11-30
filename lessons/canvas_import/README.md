@@ -40,12 +40,12 @@ Canvas editor and re-point it at the real item. The full token list is in
 
 **Help pages** come from `guides/*.json`, one Canvas Page each, in the Start Here module under
 the front page.  The front page links to each one.  *Saving and Handing In Your Work* walks
-through saving in Processing, finding the sketch in Finder, zipping it, and uploading it, with
-tables of fixes for when Finder looks wrong.  Every Assignment's "What to turn in" box links to
+through saving in Processing, zipping the sketch with SketchZipper, and uploading it, with
+tables of fixes for when something looks wrong.  The Finder way is at the bottom, as a last resort.  Every Assignment's "What to turn in" box links to
 it, and it has its own AI-helper button (`flint:files`).  Its longer twin is the book's Student
 Reference, `../chapters/student_reference_files.md`:  keep the steps in the two the same.
 A section's optional `shot` (`file`, `caption`, and a `width` in pixels, 440 by default) puts
-a screenshot under its steps.  Its `<img>` names the PNG in `../chapters/screenshots`, which the
+a screenshot under its steps, and `shots`, a list of them, puts several.  Its `<img>` names the PNG in `../chapters/screenshots`, which the
 manifest gives as `imageFolder`;  the Canvas importer uploads it to the course's Files and points
 the `src` at it.
 
