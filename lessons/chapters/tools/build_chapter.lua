@@ -626,6 +626,11 @@ local STYLES = {
 <w:name w:val="Book Subtitle"/><w:basedOn w:val="Normal"/>
 <w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="480"/></w:pPr>
 <w:rPr><w:i/><w:color w:val="2D3B47"/><w:sz w:val="30"/><w:szCs w:val="30"/></w:rPr></w:style>]],
+  -- The license line where a handout opens.
+  BookLicense = [[<w:style w:type="paragraph" w:customStyle="1" w:styleId="BookLicense">
+<w:name w:val="Book License"/><w:basedOn w:val="Normal"/>
+<w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="120"/></w:pPr>
+<w:rPr><w:color w:val="5B6B7A"/><w:sz w:val="15"/><w:szCs w:val="15"/></w:rPr></w:style>]],
   BookByline = [[<w:style w:type="paragraph" w:customStyle="1" w:styleId="BookByline">
 <w:name w:val="Book Byline"/><w:basedOn w:val="Normal"/>
 <w:pPr><w:jc w:val="center"/><w:spacing w:before="0" w:after="60"/></w:pPr>
@@ -997,9 +1002,14 @@ local BOOK_TITLE = "Objects First with Processing"   -- Jason's, 2026-10-20
 local BOOK_TAGLINE = "Your character, your world, your rules."
 -- The copyright page.  One paragraph a line, a blank line for a gap, and a
 -- line that is only a URL becomes a link.
+local BOOK_COPYRIGHT = "\u{A9} 2026 Jason Cox"
+-- The small line where each chapter and each later meeting opens, so every
+-- handout cut from the book carries the license on its first page.
+local BOOK_NOTICE = BOOK_COPYRIGHT .. ".  Licensed under CC BY-NC-SA 4.0:  "
+  .. "creativecommons.org/licenses/by-nc-sa/4.0"
 local BOOK_LICENSE = {
   BOOK_TITLE,
-  "Copyright \u{A9} 2026 Jason Cox",
+  "Copyright " .. BOOK_COPYRIGHT,
   "",
   "This book is licensed under the Creative Commons",
   "Attribution-NonCommercial-ShareAlike 4.0 International license",
@@ -1101,6 +1111,10 @@ local function compile_book()
     if subtitle then
       blocks:insert(styled("Subtitle", pandoc.read(subtitle, READER).blocks[1].content))
     end
+    local notice = function()
+      return styled("Book License", { pandoc.Str((BOOK_NOTICE:gsub("  ", NBSP .. " "))) })
+    end
+    blocks:insert(notice())
 
     -- The chapter's title page:  its picture, if build/book/art has one, and
     -- its opening from lessons/chapters/book/:  a line of prose, then a moment
@@ -1145,6 +1159,14 @@ local function compile_book()
     for k, block in ipairs(doc.blocks) do
       if block.t == "Header" and block.level == 2 and k > 1 then blocks:insert(PAGE_BREAK) end
       blocks:insert(block)
+      -- A later meeting opens on a Part heading, and its handout starts there.
+      if block.t == "Header" and block.level == 2 then
+        local text = pandoc.utils.stringify(block)
+        for m = 2, #cfg.meetings do
+          local starts = cfg.meetings[m].starts:gsub("^#+%s*", "")
+          if text:sub(1, #starts) == starts then blocks:insert(notice()) end
+        end
+      end
     end
     ::continue::
   end
