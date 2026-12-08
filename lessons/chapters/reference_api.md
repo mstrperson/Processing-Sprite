@@ -151,7 +151,7 @@ leaves `vel` alone.  So the velocity's direction is ignored:  `(5, 0)`, `(0, 5)`
 step, which is why Chapter 4's Watch out says to set one.  Within one step of the
 mouse it overshoots, and jitters back and forth by up to the speed.
 
-It had one real bug, **fixed on 2026-10-30** with a guard clause:  when the
+It had one real bug, **fixed in library 1.0.1** with a guard clause:  when the
 sprite is exactly on the mouse, `followMouse()` now returns without moving.
 Before the fix, `mDir` was `(0, 0)` there, `unitVector()` divided by zero, and
 the position became `(NaN, NaN)`.  Every later step added to NaN and got NaN, so
@@ -172,7 +172,7 @@ vanished sprite turns up now, that computer has an older copy of the library.
 The guard doesn't change the jitter within one step of the mouse.  Part Five has
 a fuller fix that removes it too.
 
-**`follow(Sprite other)`**, added on 2026-10-30, is `followMouse()` for a sprite
+**`follow(Sprite other)`**, added in library 1.0.1, is `followMouse()` for a sprite
 target, with one difference:  it only turns.  It points the velocity straight at
 the other sprite, keeps the speed, and leaves the step to `move()`:
 
@@ -303,7 +303,7 @@ back to Blob's circle, which makes trade-off 1 easier to explain.
 **5.  `Block` is a `Blob`.**  A rectangle isn't a circle, and `Block` inherits
 anyway, to reuse `myColor` and to fit wherever a Blob fits.  Its radius is 0,
 so it needs a collision check of its own, and it has one:  `Block` overrides
-`collidesWith()` with a rectangle check (A2.11).  Until 2026-11-05 it didn't,
+`collidesWith()` with a rectangle check (A2.11).  Before library 1.0.2 it didn't,
 and a `Block`'s hitbox was a single point at its top-left corner.  `distanceTo()`
 still measures to the corner.  That's where `pos` is.  What it buys:  one more
 thing that goes anywhere a `Blob` goes, at no cost in new code.
@@ -520,15 +520,15 @@ No chapter uses `Event`.
 
 Everything this run found, with a suggested fix for each.  The fixes are
 suggestions.  Only the first was built and run, as an override in a sketch.  The
-library itself took a smaller fix for the first, on 2026-10-30, and fixed
-`Block`'s collision on 2026-11-05.  It is otherwise unchanged.
+library itself took a smaller fix for the first, in 1.0.1, and fixed
+`Block`'s collision in 1.0.2.  It is otherwise unchanged.
 
 | Where | The issue | Suggested fix |
 |---|---|---|
-| `Sprite.followMouse()` | Landing exactly on the mouse divided by zero:  the position became NaN, and the sprite vanished for good.  **Fixed 2026-10-30** with a guard clause (A2.6).  Within one step it still jitters. | Land on the mouse when it's within one step (below).  This would also end the jitter. |
+| `Sprite.followMouse()` | Landing exactly on the mouse divided by zero:  the position became NaN, and the sprite vanished for good.  **Fixed in library 1.0.1** with a guard clause (A2.6).  Within one step it still jitters. | Land on the mouse when it's within one step (below).  This would also end the jitter. |
 | `Sprite.getPosition()`, `getVelocity()`, `moveTo(Vector2D)`, `setVelocity(Vector2D)`, `Sprite(PApplet, Vector2D)` | Share vectors with the caller (A2.7). | Hand out and store copies:  `return new Vector2D(pos.x, pos.y);`, `pos = new Vector2D(p.x, p.y);`. |
 | `ImageSprite` | A missing file stops the sketch later, at `drawSprite()`, with `NullPointerException`. | In `drawSprite()`, `if (img == null) return;`, or draw a placeholder rectangle. |
-| `Block` | Inherited a collision circle of radius 0 at its corner, so a Blob in the middle of a `Block` wasn't touching it.  **Fixed 2026-11-05** (library 1.0.2):  `Block` overrides `collidesWith()` with a rectangle check (A2.11). | Done. |
+| `Block` | Inherited a collision circle of radius 0 at its corner, so a Blob in the middle of a `Block` wasn't touching it.  **Fixed in library 1.0.2**:  `Block` overrides `collidesWith()` with a rectangle check (A2.11). | Done. |
 | `Blob.drawSprite()`, `Block.drawSprite()` | Leave fill and stroke changed for everything after them (A2.10). | Wrap each in `parent.pushStyle()` and `parent.popStyle()`, the way `ImageSprite` does.  This would also give Chapter 1's blob and Chapter 5's coin the same outline. |
 | `Event` | Ambiguous by name in a sketch, and can't call methods in a sketch's classes. | Rename it, `GameEvent`, and call `method.setAccessible(true)` in `bind()`. |
 | `Vector2D.theta()` | `atan(y / x)` can't tell left from right, so `angleTo()` is wrong for left-pointing vectors. | `(float) Math.atan2(y, x)`. |

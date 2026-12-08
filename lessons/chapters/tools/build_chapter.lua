@@ -973,7 +973,8 @@ end
 ---------------------------------------------------------------------------
 
 -- `pandoc lua build_chapter.lua book` puts every chapter, whole, into one Word
--- file:  a title page, a table of contents, then each piece in BOOK order.
+-- file:  a title page, a copyright page with the license, a table of contents,
+-- then each piece in BOOK order.
 -- Every page gets a 1.5-inch left margin, so a three-hole punch clears the
 -- text when it's printed one-sided.  Word fills in the contents and the page
 -- numbers afterward;  lessons/chapters/tools/finish_book.ps1 does that and
@@ -994,6 +995,26 @@ local BOOK = {
 }
 local BOOK_TITLE = "Objects First with Processing"   -- Jason's, 2026-10-20
 local BOOK_TAGLINE = "Your character, your world, your rules."
+-- The copyright page.  One paragraph a line, a blank line for a gap, and a
+-- line that is only a URL becomes a link.
+local BOOK_LICENSE = {
+  BOOK_TITLE,
+  "Copyright \u{A9} 2026 Jason Cox",
+  "",
+  "This book is licensed under the Creative Commons",
+  "Attribution-NonCommercial-ShareAlike 4.0 International license",
+  "(CC BY-NC-SA 4.0).",
+  "",
+  "You may copy this book and share it, and you may change it or build on it,",
+  "on three conditions.  Give credit to the author.  Keep it non-commercial.",
+  "Share what you make from it under this same license.",
+  "",
+  "The full license:",
+  "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "",
+  "The book's source, the SpriteGame library, and every sketch in it:",
+  "https://github.com/mstrperson/Processing-Sprite",
+}
 
 local function styled(style, inlines)
   return pandoc.Div({ pandoc.Para(inlines) }, { ["custom-style"] = style })
@@ -1019,6 +1040,19 @@ local function compile_book()
   blocks:insert(styled("Book Byline", { pandoc.Str("Jason Cox") }))
   blocks:insert(styled("Book Byline", { pandoc.Str("written with Claude, an AI writing assistant") }))
   blocks:insert(styled("Book Byline", { pandoc.Str("Draft, " .. os.date("%B %Y")) }))
+  -- The copyright page, on the back of the title page.  The license is the
+  -- repository's LICENSE:  change the two together.
+  blocks:insert(PAGE_BREAK)
+  for _, line in ipairs(BOOK_LICENSE) do
+    if line == "" then
+      blocks:insert(styled("Book Byline", { pandoc.Str(NBSP) }))
+    else
+      local url = line:match("^https?://%S+$")
+      blocks:insert(styled("Book Byline", url
+        and { pandoc.Link({ pandoc.Str(url) }, url) }
+        or { pandoc.Str((line:gsub("  ", NBSP .. " "))) }))
+    end
+  end
   blocks:insert(PAGE_BREAK)
   blocks:insert(styled("Book Title", { pandoc.Str("Contents") }))
   blocks:insert(pandoc.RawBlock("openxml", '<w:p><w:r><w:fldChar w:fldCharType="begin"/></w:r>'
