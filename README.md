@@ -2,7 +2,7 @@
 
 **A Processing library for teaching Object-Oriented Programming through game development.**
 
-SpriteGame gives beginner programmers a concrete, visual context for learning the core ideas of OOP — classes, objects, inheritance, encapsulation, and polymorphism — by building sprite-based games in [Processing](https://processing.org).  It is designed around an **Objects First** curriculum philosophy: students encounter and use objects from their very first lesson, and extend the library's own classes to create their own sprites long before they understand every detail of how the machinery works.
+SpriteGame gives beginner programmers a concrete, visual context for learning the core ideas of OOP (classes, objects, inheritance, encapsulation, and polymorphism) by building sprite-based games in [Processing](https://processing.org).  It is designed around an **Objects First** curriculum philosophy:  students encounter and use objects from their very first lesson, and extend the library's own classes to create their own sprites long before they understand every detail of how the machinery works.
 
 ---
 
@@ -26,7 +26,7 @@ SpriteGame gives beginner programmers a concrete, visual context for learning th
 
 ### Objects First
 
-The traditional approach to teaching programming starts with variables, then control flow, then functions, and finally — weeks or months later — objects.  By the time students reach OOP the syntax feels abstract and the motivation is unclear.
+The traditional approach to teaching programming starts with variables, then control flow, then functions, and finally, weeks or months later, objects.  By the time students reach OOP the syntax feels abstract and the motivation is unclear.
 
 **Objects First** inverts this.  Students write code that creates and talks to objects on day one.  They observe the behavior before they understand the implementation.  Curiosity about *how* it works is the bridge to reading and writing class definitions themselves.
 
@@ -34,13 +34,13 @@ SpriteGame is designed to support this progression:
 
 | Stage | What the student does | OOP concept encountered |
 |---|---|---|
-| **1 — Use** | Create `Blob` and `Block` objects, call `move()` and `drawSprite()` | Objects, method calls, constructors |
-| **2 — Observe** | See that different objects share behavior but look different | Polymorphism in practice |
-| **3 — Extend** | Write `class MySprite extends Sprite` in a `.pde` file | Inheritance, `super()`, overriding |
-| **4 — Design** | Add new fields and methods to their subclass | Encapsulation, abstraction |
-| **5 — Compose** | Build a `CompoundSprite` from multiple parts | Composition vs. inheritance |
+| **1 - Use** | Create `Blob` and `Block` objects, call `move()` and `drawSprite()` | Objects, method calls, constructors |
+| **2 - Observe** | See that different objects share behavior but look different | Polymorphism in practice |
+| **3 - Extend** | Write `class MySprite extends Sprite` in a `.pde` file | Inheritance, `super()`, overriding |
+| **4 - Design** | Add new fields and methods to their subclass | Encapsulation, abstraction |
+| **5 - Compose** | Build a `CompoundSprite` from multiple parts | Composition vs. inheritance |
 
-The library intentionally keeps its own source code readable and well-documented so that students who are ready to look under the hood can do so without being overwhelmed.
+The library intentionally keeps its own source code readable and well-documented so that students who are ready to look under the hood can follow what they find there.
 
 ---
 
@@ -59,21 +59,21 @@ Each chapter is also a PDF of its own, in [lessons/chapters/build/pdf/](lessons/
 
 | | Chapter | Starter sketch |
 |---|---|---|
-| | [Prologue — How This Book Works](lessons/chapters/build/pdf/Prologue.pdf) | |
-| **Unit 1** | [Chapter 1 — Hello, Blob!](lessons/chapters/build/pdf/Chapter01.pdf) | `Lesson01_HelloBlob` |
-| | [Chapter 2 — Draw Your Character](lessons/chapters/build/pdf/Chapter02.pdf) | `Lesson02_DrawYourCharacter` |
-| | [Chapter 3 — Bring It to Life](lessons/chapters/build/pdf/Chapter03.pdf) | `Lesson03_BringItToLife` |
-| | [Chapter 4 — You're in Control](lessons/chapters/build/pdf/Chapter04.pdf) | `Lesson04_YoureInControl_Mouse`, `Lesson04_YoureInControl_Keys` |
-| **Unit 2** | [Chapter 5 — Build Your World](lessons/chapters/build/pdf/Chapter05.pdf) | `Lesson05_BuildYourWorld` |
-| | Chapter 6 — Collisions:  [Meeting 1](lessons/chapters/build/pdf/Chapter06_Meeting1.pdf), [Meeting 2](lessons/chapters/build/pdf/Chapter06_Meeting2.pdf) | `Lesson06_Collisions_Day1`, `Lesson06_Collisions_Day2` |
-| | Chapter 7 — Build Your Game:  [Meeting 1](lessons/chapters/build/pdf/Chapter07_Meeting1.pdf), [Meeting 2](lessons/chapters/build/pdf/Chapter07_Meeting2.pdf), [Meeting 3](lessons/chapters/build/pdf/Chapter07_Meeting3.pdf) | `Lesson07_BuildYourGame` |
-| **Bonus** | [Bonus A — Images](lessons/chapters/build/pdf/BonusA.pdf) | `BonusA_Images` |
-| | [Bonus B — Sounds](lessons/chapters/build/pdf/BonusB.pdf) | `BonusB_Sounds` |
-| | [Bonus C — Animate Your Character](lessons/chapters/build/pdf/BonusC.pdf) | `BonusC_Animation` |
-| | [Bonus D — Lists and Loops](lessons/chapters/build/pdf/BonusD.pdf) | `BonusD_Lists` |
-| **Appendices** | [Appendix 1 — Saving and Handing In](lessons/chapters/build/pdf/Appendix1.pdf) | `SketchZipper` |
-| | [Appendix 2 — The SpriteGame Library](lessons/chapters/build/pdf/Appendix2.pdf) | |
-| | [Appendix 3 — The Sparky Prompts](lessons/chapters/build/pdf/Appendix3.pdf) | |
+| | [Prologue - How This Book Works](lessons/chapters/build/pdf/Prologue.pdf) | |
+| **Unit 1** | [Chapter 1 - Hello, Blob!](lessons/chapters/build/pdf/Chapter01.pdf) | `Lesson01_HelloBlob` |
+| | [Chapter 2 - Draw Your Character](lessons/chapters/build/pdf/Chapter02.pdf) | `Lesson02_DrawYourCharacter` |
+| | [Chapter 3 - Bring It to Life](lessons/chapters/build/pdf/Chapter03.pdf) | `Lesson03_BringItToLife` |
+| | [Chapter 4 - You're in Control](lessons/chapters/build/pdf/Chapter04.pdf) | `Lesson04_YoureInControl_Mouse`, `Lesson04_YoureInControl_Keys` |
+| **Unit 2** | [Chapter 5 - Build Your World](lessons/chapters/build/pdf/Chapter05.pdf) | `Lesson05_BuildYourWorld` |
+| | Chapter 6 - Collisions:  [Meeting 1](lessons/chapters/build/pdf/Chapter06_Meeting1.pdf), [Meeting 2](lessons/chapters/build/pdf/Chapter06_Meeting2.pdf) | `Lesson06_Collisions_Day1`, `Lesson06_Collisions_Day2` |
+| | Chapter 7 - Build Your Game:  [Meeting 1](lessons/chapters/build/pdf/Chapter07_Meeting1.pdf), [Meeting 2](lessons/chapters/build/pdf/Chapter07_Meeting2.pdf), [Meeting 3](lessons/chapters/build/pdf/Chapter07_Meeting3.pdf) | `Lesson07_BuildYourGame` |
+| **Bonus** | [Bonus A - Images](lessons/chapters/build/pdf/BonusA.pdf) | `BonusA_Images` |
+| | [Bonus B - Sounds](lessons/chapters/build/pdf/BonusB.pdf) | `BonusB_Sounds` |
+| | [Bonus C - Animate Your Character](lessons/chapters/build/pdf/BonusC.pdf) | `BonusC_Animation` |
+| | [Bonus D - Lists and Loops](lessons/chapters/build/pdf/BonusD.pdf) | `BonusD_Lists` |
+| **Appendices** | [Appendix 1 - Saving and Handing In](lessons/chapters/build/pdf/Appendix1.pdf) | `SketchZipper` |
+| | [Appendix 2 - The SpriteGame Library](lessons/chapters/build/pdf/Appendix2.pdf) | |
+| | [Appendix 3 - The Sparky Prompts](lessons/chapters/build/pdf/Appendix3.pdf) | |
 
 The starter sketches install with the library.  In Processing, they're under **File → Examples → Contributed Libraries → SpriteGame → Lessons**.
 
@@ -84,8 +84,8 @@ The chapters are written in Markdown in [lessons/chapters/](lessons/chapters/), 
 **Sparky** is the AI helper students open from each lesson.  There's one Sparky per lesson, one for saving and handing in work, and one for the whole course.  The prompts are written for [Flint](https://www.flintk12.com), and they're plain text, so they can be pasted into any AI tutoring platform.
 
 - **[The catalog of Sparky prompts](lessons/flint/README.md)** lists every helper and the lesson it belongs to.
-- [lessons/flint/helpers/](lessons/flint/helpers/) holds the finished prompts, ready to paste.
-- [lessons/flint/src/sparky_rules.md](lessons/flint/src/sparky_rules.md) holds the rules every Sparky follows.
+- [lessons/flint/helpers/](lessons/flint/helpers/) has the finished prompts, ready to paste.
+- [lessons/flint/src/sparky_rules.md](lessons/flint/src/sparky_rules.md) has the rules every Sparky follows.
 - [Appendix 3 of the book](lessons/chapters/build/pdf/Appendix3.pdf) prints every prompt, with the goals and the student feedback behind the rules.
 
 ### For Canvas
@@ -97,7 +97,7 @@ The chapters are written in Markdown in [lessons/chapters/](lessons/chapters/), 
 ## Requirements
 
 - [Processing 4](https://processing.org/download) (4.0 or later)
-- Java 17 (bundled with Processing 4 — no separate install needed)
+- Java 17 (it comes bundled with Processing 4)
 
 ---
 
@@ -105,11 +105,11 @@ The chapters are written in Markdown in [lessons/chapters/](lessons/chapters/), 
 
 1. Download [SpriteGame.zip](https://github.com/mstrperson/Processing-Sprite/raw/master/releases/download/latest/SpriteGame.zip) (version 1.0.3).
 2. Unzip it, and copy the `SpriteGame` folder into your Processing libraries directory:
-   - **Windows:** `Documents\Processing\libraries\`
-   - **macOS:** `~/Documents/Processing/libraries/`
-   - **Linux:** `~/sketchbook/libraries/`
+   - **Windows:**  `Documents\Processing\libraries\`
+   - **macOS:**  `~/Documents/Processing/libraries/`
+   - **Linux:**  `~/sketchbook/libraries/`
 3. Restart Processing, if you have it running.
-4. Verify the install: **Sketch → Import Library → SpriteGame** should appear in the menu.
+4. Verify the install:  **Sketch → Import Library → SpriteGame** should appear in the menu.
 
 ---
 
@@ -145,7 +145,7 @@ void draw() {
 }
 ```
 
-Every sprite automatically wraps around the screen edges when `move()` is called — no boundary-checking code required.  To make sprites bounce or stop at the edges instead, see [`ScreenBehavior`](#screenbehavior).
+Every sprite automatically wraps around the screen edges when `move()` is called.  The library does the boundary checking.  To make sprites bounce or stop at the edges instead, see [`ScreenBehavior`](#screenbehavior).
 
 ---
 
@@ -161,9 +161,9 @@ Sprite  (abstract)
 └── CompoundSprite
     └── AnimatedSprite
 
-Vector2D        — 2D vector math
-ScreenBehavior  — what sprites do at the screen edges
-Event           — event / listener system
+Vector2D        -- 2D vector math
+ScreenBehavior  -- what sprites do at the screen edges
+Event           -- event / listener system
 ```
 
 The full Javadoc is in [reference/](reference/), and it's included in the download.  After installing, open `reference/index.html` inside the `SpriteGame` library folder.
@@ -172,7 +172,7 @@ The full Javadoc is in [reference/](reference/), and it's included in the downlo
 
 ### `Sprite` *(abstract)*
 
-The base class for everything in the library.  A `Sprite` knows its position (`pos`) and velocity (`vel`) as [`Vector2D`](#vector2d) objects, knows how to move itself, and declares `drawSprite()` as abstract — meaning every concrete subclass **must** decide how it looks.
+The base class for everything in the library.  A `Sprite` knows its position (`pos`) and velocity (`vel`) as [`Vector2D`](#vector2d) objects, knows how to move itself, and declares `drawSprite()` as abstract -- meaning every concrete subclass **must** decide how it looks.
 
 **Key methods**
 
@@ -187,7 +187,7 @@ The base class for everything in the library.  A `Sprite` knows its position (`p
 | `follow(Sprite)` | Points the velocity at another sprite, keeping the current speed; call before `move()` |
 | `keyboardControl()` | Maps arrow keys to velocity; call from `keyPressed()` |
 | `distanceTo(Sprite)` | Returns pixel distance to another sprite |
-| `drawSprite()` | **Abstract** — subclasses must implement this |
+| `drawSprite()` | **Abstract** -- subclasses must implement this |
 
 Every constructor requires `this` as the first argument so the sprite can access the sketch's drawing functions and screen dimensions:
 
@@ -248,7 +248,7 @@ boss.rotate(0.03);        // add a little more rotation each frame
 
 ### `CompoundSprite`
 
-A container that groups multiple sprites so they move together as one unit.  Children can still have their own independent velocity on top of the group velocity — useful for animated characters made of several parts.
+A container that groups multiple sprites so they move together as one unit.  Children can still have their own independent velocity on top of the group velocity -- useful for animated characters made of several parts.
 
 ```java
 Blob body = new Blob(this, 200, 300, 40, color(30, 100, 200));
@@ -273,7 +273,7 @@ player.drawSprite();
 ### `AnimatedSprite`
 
 A `CompoundSprite` that uses its child sprites as animation frames and draws
-one frame at a time.  `frameRate` means game frames per animation frame: a
+one frame at a time.  `frameRate` means game frames per animation frame:  a
 value of `8` holds each animation frame for 8 calls to `drawSprite()`.
 
 ```java
@@ -340,7 +340,7 @@ void setup() {
 
 ### `Event`
 
-A reflection-based event and listener system for connecting game events to response functions without tight coupling.  Useful once students are comfortable with OOP and want to explore the Observer pattern.
+A reflection-based event and listener system that keeps game events and the functions that respond to them loosely coupled.  Useful once students are comfortable with OOP and want to explore the Observer pattern.
 
 ```java
 // Declare an event that passes no arguments
@@ -362,7 +362,7 @@ onCoinCollected.unbind(scoreBoard, "incrementScore");
 
 The most important feature of SpriteGame is that it is designed to be **extended**.  Students create their own sprite types by writing a class that `extends Sprite` directly in a `.pde` file alongside their sketch.
 
-The only requirement is implementing `drawSprite()`.  Everything else — position, velocity, `move()`, `followMouse()`, `keyboardControl()` — is inherited automatically.
+The only requirement is implementing `drawSprite()`.  Everything else (position, velocity, `move()`, `followMouse()`, `keyboardControl()`) is inherited automatically.
 
 ```java
 // In MySketch/Asteroid.pde
@@ -415,7 +415,7 @@ Open any example via **File → Examples → Contributed Libraries → SpriteGam
 
 Ten randomly colored `Blob` objects bounce around a full-screen window and wrap at the edges.  The simplest possible introduction to the library.
 
-**Concepts:** `Blob`, `ArrayList`, `move()`, `drawSprite()`
+**Concepts:**  `Blob`, `ArrayList`, `move()`, `drawSprite()`
 
 ---
 
@@ -423,9 +423,9 @@ Ten randomly colored `Blob` objects bounce around a full-screen window and wrap 
 
 A sky-and-ground scene with a drifting sun, animated clouds, and placeholder trees.  `Cloud` and `Sun` are complete working sprites; `Tree` is a commented shell for students to fill in.
 
-**Concepts:** Extending `Sprite`, `drawSprite()` implementation, draw-order layering, the `size` scaling pattern
+**Concepts:**  Extending `Sprite`, `drawSprite()` implementation, draw-order layering, the `size` scaling pattern
 
-The `Tree` class is intentionally left incomplete — drawing the tree is the student's assignment.
+The `Tree` class is intentionally left incomplete -- drawing the tree is the student's assignment.
 
 ---
 
@@ -436,7 +436,7 @@ and a shimmering sun.  Each cloud animation is built from several `CloudFrame`
 sprites with slightly different shapes and grey values; the sun animation uses
 several `SunFrame` sprites with changing ray lengths.
 
-**Concepts:** `AnimatedSprite`, sprite frames, frame rate, builder-style
+**Concepts:**  `AnimatedSprite`, sprite frames, frame rate, builder-style
 animation setup, grouped movement
 
 ---
@@ -447,7 +447,7 @@ A playable Asteroids-style arcade game with a rotating ship, thrust, bullets,
 splitting asteroids, scoring, lives, waves, invincibility after respawn, and
 restart after game over.
 
-**Concepts:** Custom `Sprite` subclasses, `Vector2D` velocity math, sprite
+**Concepts:**  Custom `Sprite` subclasses, `Vector2D` velocity math, sprite
 lists, collision checks, game state, and screen wrapping
 
 ---
@@ -456,7 +456,7 @@ lists, collision checks, game state, and screen wrapping
 
 A fully functional four-function calculator where each key is a `Button` sprite wired to a lambda via `onClicked()`.
 
-**Concepts:** Strategy pattern, lambda expressions, `Action` functional interface, builder-style chaining, the Observer pattern
+**Concepts:**  Strategy pattern, lambda expressions, `Action` functional interface, builder-style chaining, the Observer pattern
 
 ```java
 // Each button is told what to do via a lambda.
@@ -474,7 +474,7 @@ new Button(this, x, y, 75, 75, "+", orange, white)
 
 A night city skyline with twinkling stars and fireworks.  Stars are `Blob`s, and buildings are `Block`s with lit windows.  Rockets rise until gravity stops them, then burst into a ring of sparks that fall and fade.
 
-**Concepts:** Extending `Blob` and `Block`, `ScreenBehavior.NoWalls`, gravity, adding to and removing from an `ArrayList` while the sketch runs
+**Concepts:**  Extending `Blob` and `Block`, `ScreenBehavior.NoWalls`, gravity, adding to and removing from an `ArrayList` while the sketch runs
 
 ---
 
@@ -482,7 +482,7 @@ A night city skyline with twinkling stars and fireworks.  Stars are `Blob`s, and
 
 A self-similar orbital fractal built from nested `CompoundSprite`s, with `Blob`s at the leaf tips.  Each level spins the opposite way from the one above it, and a fading overlay leaves motion trails.  Press **+** or **-** to change the depth.
 
-**Concepts:** Recursion, extending `CompoundSprite`, composition, nested motion
+**Concepts:**  Recursion, extending `CompoundSprite`, composition, nested motion
 
 ---
 
@@ -499,7 +499,7 @@ Processing sketchbook; the student picks one and clicks **Save to Zip**, and a
 `.zip` of the whole sketch folder is saved to the Desktop, ready to upload to
 Canvas.  It doesn't use the SpriteGame library.
 
-**Concepts:** `java.io.File`, `java.util.zip`, recursion over folders,
+**Concepts:**  `java.io.File`, `java.util.zip`, recursion over folders,
 `thread()` for background work, a hand-drawn list and button
 
 ---
@@ -515,7 +515,7 @@ MSYS2, Cygwin, or WSL.
 bash build.sh
 ```
 
-Output: `library/SpriteGame.jar`
+Output:  `library/SpriteGame.jar`
 
 If Processing is installed in an unusual location, pass explicit paths:
 
@@ -525,14 +525,14 @@ CORE_JAR="/path/to/core.jar" JAVAC="/path/to/javac" bash build.sh
 ```
 
 The script compiles all sources in `src/coxprogramming/processing/sprites/`
-against Processing's `core.jar` and packages the result. Native Windows
-PowerShell cannot run `.sh` files directly; use Git Bash or WSL.
+against Processing's `core.jar` and packages the result.  On Windows, run it
+from Git Bash or WSL, since `.sh` files need a Bash shell.
 
 ### Deploying to your sketchbook
 
 After building, `deploy.sh` installs the library directly into your local
-Processing sketchbook so Processing can load it immediately — no manual copying
-required.  `build.sh` calls `deploy.sh` automatically, so a single
+Processing sketchbook so Processing can load it immediately.
+`build.sh` calls `deploy.sh` automatically, so a single
 `bash build.sh` both compiles and deploys.
 
 You can also run it on its own after a successful build:
@@ -555,7 +555,7 @@ If your sketchbook is in a non-standard location, override it:
 PROCESSING_SKETCHBOOK="/path/to/sketchbook" bash deploy.sh
 ```
 
-**Note:** if Processing has the library open when you deploy, the copy may
+**Note:**  if Processing has the library open when you deploy, the copy may
 fail.  Close Processing first, then re-run `bash deploy.sh`.  The compiled JAR
 is always available at `library/SpriteGame.jar` regardless.
 
@@ -581,8 +581,8 @@ The release files go to `releases/download/latest/`:  `SpriteGame.zip`, `SpriteG
 
 ## Credits
 
-- Library design and implementation — **Jason Cox**, Winsor School
-- `Event` class — originally by **Stephcraft**, adapted for this library
+- Library design and implementation -- **Jason Cox**, Winsor School
+- `Event` class -- originally by **Stephcraft**, adapted for this library
 - Built for [Processing 4](https://processing.org)
 
 ---
